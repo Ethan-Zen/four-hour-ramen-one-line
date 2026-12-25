@@ -1,0 +1,11 @@
+{
+  "name": "four-hour-ramen-one-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One line that gives a complete bowl of ramen, for make.fun's judged-artifact bounty",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
